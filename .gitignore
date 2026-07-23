@@ -1,0 +1,52 @@
+# WordPress
+wp-config.php
+.htaccess
+
+# WP-CLI
+wp-cli.local.yml
+
+# Large/Unnecessary WP directories
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/cache/
+/wp-content/backups/
+
+# Plugins
+# Keep your custom plugins, exclude common third-party plugins
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+
+# Themes
+# Exclude default WordPress themes
+wp-content/themes/twenty*/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.sql
+*.sqlite
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
